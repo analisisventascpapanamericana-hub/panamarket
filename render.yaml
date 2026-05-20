@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: panamarket-backend
+    env: node
+    region: ohio          # us-east-1 (más cercano a Venezuela)
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false        # Lo añades manualmente en el dashboard de Render
+      - key: MONGODB_BACKUP_URI
+        sync: false        # Opcional: tu cluster de backup
+      - key: JWT_SECRET
+        generateValue: true
+      - key: IMGBB_API_KEY
+        value: a6c4259ddfcb28d38be300b5a14817be
+      - key: FRONTEND_URL
+        sync: false        # Ej: https://panamarket.pages.dev

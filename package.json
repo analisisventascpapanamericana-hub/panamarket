@@ -1,0 +1,17 @@
+{
+  "name": "panamarket",
+  "version": "2.0.0",
+  "description": "PanaMarket - Tu mercado de confianza venezolano",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "seed": "node backend/seed.js"
+  },
+  "keywords": ["marketplace", "venezuela", "ecommerce"],
+  "author": "PanaMarket",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
